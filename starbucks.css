@@ -1,0 +1,151 @@
+@font-face{
+     font-family: "myfont";
+     src: url("./fonts/Coolvetica\ Rg.otf");
+}
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+.logo img{
+    height: 6rem;
+    margin-top: 2rem;
+}
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 90%;
+    height: 12vh;
+    position: fixed;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+.navlist{
+    display: flex;
+    gap: 2.5rem;
+}
+.navlist a{
+    text-decoration: none;
+    color: white;
+    font-size: 1.2rem;
+    letter-spacing: .08rem;
+}
+.navlist li{
+    list-style-type: none;
+}
+.hero{
+    display: flex;
+}
+.hero .left{
+    background-color:  rgb(220, 220, 220);;
+    padding-left: 3rem;
+
+}
+.hero .right{
+    background-color:  darkgreen;
+    justify-content: center;
+
+}
+.hero .hero_split{
+    width: 50%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+.navlist .slider{
+    background-color: rgba(222, 222, 222, 0.282);
+    width: 6rem;
+    height: 5rem;
+    position: absolute;
+    top: 0;
+    right: 300px;
+    border-top: .3rem solid;
+    border-radius: 0  0 2rem 2rem;
+    backdrop-filter: blur (.5rem);
+    z-index: -1;
+    transition: .5s ease-in-out;
+}
+.navlist li:nth-child(2):hover ~ .slider{
+    right: 210px ;
+}
+.navlist li:nth-child(3):hover ~ .slider{
+    right: 110px ;
+}
+.navlist li:nth-child(4):hover ~ .slider{
+    right: -8px ;
+}
+.left .content{
+    color: darkgreen;
+}
+.content h1{
+    font-size: 4rem;
+    -webkit-text-fill-color: transparent;
+    -webkit-text-stroke: .1rem darkgreen;
+    letter-spacing: .1rem; ;
+}
+.content p{
+    color: rgb(101, 67, 33) ;
+    font-size: 1.2rem;
+    width: 85%;
+    margin: 1.2rem 0;
+    line-height: 1.5rem;
+ }
+ .content button{
+    background: radial-gradient(at top left, darkgreen, rgba(0, 100, 0, 0.633));
+    padding:  1rem 3rem;
+    border: .2rem solid white;
+    font-size: 1.3rem;
+    color: white;
+    border-radius: 4rem;
+    letter-spacing: .1rem;
+ }
+ .content button:hover{
+    background: radial-gradient(at bottom right, darkgreen, rgba(0, 100, 0, 0.633));
+ }
+ .right img{
+    height: 45%;
+    padding-left: 3rem;
+    max-width: 90%;
+ }
+ .middle{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+ }
+ .middle .circle{
+    width: 11rem;
+    height: 11rem;
+    background-color: white;
+    border-radius: 8rem;
+    background-position:center;
+    background-repeat: no-repeat;
+    position: relative;
+ }
+ .middle .circle:nth-child(1){
+    background-image: url(leaves.jpeg);
+    background-size: 150%;
+ }
+ .middle .circle:nth-child(2){
+    background-image: url(beans.jpg);
+    margin: 2rem 0;
+    background-size: 150%;
+ }
+ .middle .circle:nth-child(3){
+ background-image: url(powder.jpeg);
+ background-size: 130%;
+ }
+ .middle .circle::before{
+    content: "";
+    background-color: transparent;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top:50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 8rem;
+    border: .2rem dashed white; 
+    padding: .2rem;
+ }
